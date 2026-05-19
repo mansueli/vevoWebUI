@@ -1,0 +1,33 @@
+numpy==1.26.4
+py3langid==0.2.2
+librosa
+accelerate
+ipython
+transformers==4.47.1
+einops
+pyworld
+json5
+ruamel.yaml
+six
+huggingface_hub
+safetensors
+PyYAML
+gradio==4.41.0
+pydub
+pyopenjtalk
+pykakasi
+jieba
+cn2an
+pypinyin
+onnxruntime
+unidecode
+inflect
+phonemizer
+git+https://github.com/chameleon-ai/LangSegment-0.3.5-backup.git
+praat-parselmouth
+git+https://github.com/openai/whisper.git
+torchcrepe
+standard-aifc; python_version>='3.13'
+standard-sunau; python_version>='3.13'
+audioop-lts; python_version>='3.13'
+pygame # Only for audio playback in the gui
